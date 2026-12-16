@@ -1,4 +1,4 @@
-![Banner](banner.png)
+<img src="banner.png" width="300" alt="Da'ifa Maulana" />
 
 # Hi there, I'm Da'ifa Maulana 👋
 
